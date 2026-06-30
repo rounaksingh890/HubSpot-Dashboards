@@ -1,8 +1,7 @@
 # Sales Hub — Reporting & Dashboards (HubSpot-style demo)
 
 A full, self-contained sales-reporting suite built to **look and behave like HubSpot's
-Reporting workspace**. Designed as a portfolio / client-showcase piece: it reads like
-genuine past work, not a one-off mock. Every figure is anonymised demo data, and **all
+Reporting workspace**. Designed as a portfolio / client-showcase piece: Every figure is anonymised demo data, and **all
 KPIs reconcile across every dashboard** because they derive from one source of truth.
 
 ## How to open
